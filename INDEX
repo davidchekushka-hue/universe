@@ -1,6 +1,18 @@
 hello-alien|1.0|Тестовый пакет из космоса|hello-alien-1.0.tar.gz
 terminfo|6.5|Terminal capability database|terminfo-6.5.tar.gz
-mc|4.8|Midnight Commander visual file manager|mc-4.8.tar.gz
-vim|9.1|Vi IMproved - programmers text editor|vim-9.1.tar.gz
-btop|1.4|Resource monitor with CPU/RAM/Net graphs|btop-1.4.tar.gz
 curl|8.11|Command line tool for transferring data with URLs|curl-8.11.tar.gz
+htop|1.0|Standalone package for Alien Linux|htop-1.0.tar.gz
+btop|1.0|Standalone package for Alien Linux|btop-1.0.tar.gz
+fastfetch|1.0|Standalone package for Alien Linux|fastfetch-1.0.tar.gz
+ncdu|1.0|Standalone package for Alien Linux|ncdu-1.0.tar.gz
+mc|1.0|Standalone package for Alien Linux|mc-1.0.tar.gz
+nano|1.0|Standalone package for Alien Linux|nano-1.0.tar.gz
+vim|1.0|Standalone package for Alien Linux|vim-1.0.tar.gz
+tmux|1.0|Standalone package for Alien Linux|tmux-1.0.tar.gz
+links|1.0|Standalone package for Alien Linux|links-1.0.tar.gz
+nmap|1.0|Standalone package for Alien Linux|nmap-1.0.tar.gz
+git|1.0|Standalone package for Alien Linux|git-1.0.tar.gz
+sl|1.0|Standalone package for Alien Linux|sl-1.0.tar.gz
+cmatrix|1.0|Standalone package for Alien Linux|cmatrix-1.0.tar.gz
+cowsay|1.0|Standalone package for Alien Linux|cowsay-1.0.tar.gz
+figlet|1.0|Standalone package for Alien Linux|figlet-1.0.tar.gz
