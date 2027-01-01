@@ -1,20 +1,42 @@
 hello-alien|1.0|Тестовый пакет из космоса|hello-alien-1.0.tar.gz
 terminfo|6.5|Terminal capability database|terminfo-6.5.tar.gz
 curl|8.11|Command line tool for transferring data with URLs|curl-8.11.tar.gz
-ncdu|1.0|Standalone package for Alien Linux|ncdu-1.0.tar.gz
-yyjson|0.13.0|A high performance JSON library written in ANSI C|yyjson-0.13.0.tar.gz|
-fastfetch|2.74.0|A feature-rich and performance oriented neofetch like system information tool|fastfetch-2.74.0.tar.gz|
-htop|3.5.3|Interactive process viewer|htop-3.5.3.tar.gz|
-btop|1.4.8|A monitor of system resources, bpytop ported to C++|btop-1.4.8.tar.gz|
-mc|4.8.33|A file manager that emulates Norton Commander|mc-4.8.33.tar.gz|
-nano|9.4|Pico editor clone with enhancements|nano-9.4.tar.gz|
-vim|9.2.1629|Vi Improved, a highly configurable, improved version of the vi text editor|vim-9.2.1629.tar.gz|
-tmux|3.8_b|Terminal multiplexer|tmux-3.8_b.tar.gz|
-links|2.30|A text WWW browser, similar to Lynx|links-2.30.tar.gz|
 lua54|5.4.9|Powerful lightweight programming language designed for extending applications|lua54-5.4.9.tar.gz|
-nmap|7.993|Utility for network discovery and security auditing|nmap-7.993.tar.gz|
-git|2.98.0|the fast distributed version control system|git-2.98.0.tar.gz|
-sl|5.05|Steam Locomotive runs across your terminal when you type "sl" as you meant to type "ls"|sl-5.05.tar.gz|
-cmatrix|2.0|A curses-based scrolling 'Matrix'-like screen|cmatrix-2.0.tar.gz|
-cowsay|3.8.4|Configurable talking cow (and a bit more)|cowsay-3.8.4.tar.gz|
-figlet|2.2.5|A program for making large letters out of ordinary text|figlet-2.2.5.tar.gz|
+libs-ncurses|1.0|Shared libraries for ncurses|libs-ncurses-1.0.tar.gz|
+ncurses|1.0|Package for Alien Linux|ncurses-1.0.tar.gz|libs-ncurses
+libs-readline|1.0|Shared libraries for readline|libs-readline-1.0.tar.gz|
+readline|1.0|Package for Alien Linux|readline-1.0.tar.gz|libs-readline
+libs-openssl|1.0|Shared libraries for openssl|libs-openssl-1.0.tar.gz|
+openssl|1.0|Package for Alien Linux|openssl-1.0.tar.gz|libs-openssl
+zlib|1.0|Package for Alien Linux|zlib-1.0.tar.gz|
+libs-pcre2|1.0|Shared libraries for pcre2|libs-pcre2-1.0.tar.gz|
+pcre2|1.0|Package for Alien Linux|pcre2-1.0.tar.gz|libs-pcre2
+yyjson|1.0|Package for Alien Linux|yyjson-1.0.tar.gz|
+libs-htop|1.0|Shared libraries for htop|libs-htop-1.0.tar.gz|
+htop|1.0|Package for Alien Linux|htop-1.0.tar.gz|libs-htop
+libs-btop|1.0|Shared libraries for btop|libs-btop-1.0.tar.gz|
+btop|1.0|Package for Alien Linux|btop-1.0.tar.gz|libs-btop
+libs-fastfetch|1.0|Shared libraries for fastfetch|libs-fastfetch-1.0.tar.gz|
+fastfetch|1.0|Package for Alien Linux|fastfetch-1.0.tar.gz|libs-fastfetch
+libs-ncdu|1.0|Shared libraries for ncdu|libs-ncdu-1.0.tar.gz|
+ncdu|1.0|Package for Alien Linux|ncdu-1.0.tar.gz|libs-ncdu
+libs-mc|1.0|Shared libraries for mc|libs-mc-1.0.tar.gz|
+mc|1.0|Package for Alien Linux|mc-1.0.tar.gz|libs-mc
+libs-nano|1.0|Shared libraries for nano|libs-nano-1.0.tar.gz|
+nano|1.0|Package for Alien Linux|nano-1.0.tar.gz|libs-nano
+libs-vim|1.0|Shared libraries for vim|libs-vim-1.0.tar.gz|
+vim|1.0|Package for Alien Linux|vim-1.0.tar.gz|libs-vim
+libs-tmux|1.0|Shared libraries for tmux|libs-tmux-1.0.tar.gz|
+tmux|1.0|Package for Alien Linux|tmux-1.0.tar.gz|libs-tmux
+libs-links|1.0|Shared libraries for links|libs-links-1.0.tar.gz|
+links|1.0|Package for Alien Linux|links-1.0.tar.gz|libs-links
+libs-nmap|1.0|Shared libraries for nmap|libs-nmap-1.0.tar.gz|
+nmap|1.0|Package for Alien Linux|nmap-1.0.tar.gz|libs-nmap
+libs-git|1.0|Shared libraries for git|libs-git-1.0.tar.gz|
+git|1.0|Package for Alien Linux|git-1.0.tar.gz|libs-git
+libs-sl|1.0|Shared libraries for sl|libs-sl-1.0.tar.gz|
+sl|1.0|Package for Alien Linux|sl-1.0.tar.gz|libs-sl
+libs-cmatrix|1.0|Shared libraries for cmatrix|libs-cmatrix-1.0.tar.gz|
+cmatrix|1.0|Package for Alien Linux|cmatrix-1.0.tar.gz|libs-cmatrix
+cowsay|1.0|Package for Alien Linux|cowsay-1.0.tar.gz|
+figlet|1.0|Package for Alien Linux|figlet-1.0.tar.gz|
