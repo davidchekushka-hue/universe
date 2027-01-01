@@ -1,281 +1,71 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alien Linux 1.0 (Frosty Tux) — Документация и загрузка</title>
-    <style>
-        :root {
-            --bg: #070d07;
-            --card: #0d170d;
-            --border: #1e3d1e;
-            --green: #00ff41;
-            --green-dim: #00b32d;
-            --text: #d6ebd6;
-            --muted: #7da17d;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            background-color: var(--bg);
-            color: var(--text);
-            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-            line-height: 1.6;
-            padding: 20px;
-        }
-        .container { max-width: 860px; margin: 0 auto; }
-        header {
-            text-align: center;
-            padding: 40px 20px;
-            border: 1px solid var(--border);
-            background: var(--card);
-            border-radius: 12px;
-            margin-bottom: 24px;
-            box-shadow: 0 0 25px rgba(0, 255, 65, 0.06);
-        }
-        pre.ascii {
-            font-family: 'Courier New', Courier, monospace;
-            color: var(--green);
-            font-size: 14px;
-            line-height: 1.2;
-            display: inline-block;
-            text-align: left;
-            margin-bottom: 16px;
-        }
-        h1 { color: var(--green); font-size: 2rem; margin-bottom: 8px; }
-        .subtitle { color: var(--muted); font-size: 1.05rem; max-width: 600px; margin: 0 auto 24px; }
-        .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px; }
-        .badge {
-            background: rgba(0, 255, 65, 0.08);
-            border: 1px solid var(--green-dim);
-            color: var(--green);
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-family: monospace;
-        }
-        .btn-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-        .btn {
-            display: inline-block;
-            padding: 12px 24px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: 0.2s;
-            cursor: pointer;
-        }
-        .btn-primary { background: var(--green); color: #000; }
-        .btn-primary:hover { background: #33ff66; box-shadow: 0 0 15px rgba(0, 255, 65, 0.4); }
-        .btn-outline { border: 1px solid var(--green); color: var(--green); background: transparent; }
-        .btn-outline:hover { background: rgba(0, 255, 65, 0.1); }
-
-        section {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 24px;
-            margin-bottom: 20px;
-        }
-        h2 {
-            color: var(--green);
-            font-size: 1.35rem;
-            margin-bottom: 14px;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 8px;
-        }
-        ul { padding-left: 20px; margin-bottom: 12px; }
-        li { margin-bottom: 8px; }
-        strong { color: #fff; }
-        .code-box {
-            position: relative;
-            background: #040804;
-            border: 1px solid #183018;
-            border-radius: 8px;
-            padding: 14px 16px;
-            margin: 10px 0 16px;
-            font-family: 'Courier New', Courier, monospace;
-            color: var(--green);
-            overflow-x: auto;
-            font-size: 0.95rem;
-        }
-        .copy-btn {
-            position: absolute;
-            top: 8px;
-            right: 8px;
-            background: #132613;
-            color: var(--green);
-            border: 1px solid var(--border);
-            border-radius: 5px;
-            padding: 4px 10px;
-            font-size: 0.75rem;
-            cursor: pointer;
-        }
-        .copy-btn:hover { background: var(--green); color: #000; }
-        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
-        th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
-        th { color: var(--green); font-family: monospace; }
-        code {
-            background: rgba(0, 255, 65, 0.1);
-            color: var(--green);
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-family: monospace;
-        }
-        .tip {
-            background: rgba(0, 255, 65, 0.06);
-            border-left: 3px solid var(--green);
-            padding: 12px 16px;
-            border-radius: 0 8px 8px 0;
-            margin-top: 12px;
-            font-size: 0.95rem;
-        }
-        footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 30px; padding-bottom: 20px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alien Linux 1.0 (Frosty Tux)</title>
+<style>
+  body { background:#060c07; color:#d8eedb; font-family:system-ui,sans-serif; max-width:820px; margin:0 auto; padding:20px; line-height:1.6; }
+  nav { display:flex; gap:18px; border-bottom:1px solid #1b3820; padding-bottom:12px; margin-bottom:24px; flex-wrap:wrap; }
+  nav a { color:#00ff41; text-decoration:none; font-weight:600; }
+  header, section { background:#0c170e; border:1px solid #1b3820; border-radius:10px; padding:22px; margin-bottom:20px; }
+  h1, h2 { color:#00ff41; margin-top:0; }
+  pre { background:#030704; border:1px solid #152b19; padding:12px; border-radius:8px; color:#00ff41; overflow-x:auto; font-size:0.9rem; }
+  code { color:#00ff41; background:#030704; padding:2px 5px; border-radius:4px; }
+  .btn { display:inline-block; background:#00ff41; color:#000; padding:10px 18px; border-radius:6px; text-decoration:none; font-weight:bold; margin-right:10px; }
+</style>
 </head>
 <body>
-<div class="container">
-    <header>
-        <pre class="ascii">
-      *    \   /    *
-            o o        *
-         * .-"-.
-          /     \   *
-      *  |  O O  |
 
-         |   ^   |   *
-        /| '---' |\
-       / |       | \
-      (_/         \_)
-        </pre>
-        <h1>ALIEN LINUX 1.0</h1>
-        <p class="subtitle">Сверхлёгкий автономный Live-дистрибутив (Frosty Tux). Работает целиком в оперативной памяти, запускается за секунды и ставит софт из космоса.</p>
-        <div class="badges">
-            <span class="badge">x86_64</span>
-            <span class="badge">BusyBox + runit</span>
-            <span class="badge">apkg + [universe]</span>
-            <span class="badge">100% RAM Live</span>
-        </div>
-        <div class="btn-group">
-            <a href="https://github.com" target="_blank" class="btn btn-primary">Репозиторий [universe]</a>
-            <a href="#quickstart" class="btn btn-outline">Как запустить</a>
-        </div>
-    </header>
+<nav>
+  <a href="#about">About Alien Linux</a>
+  <a href="#install">Installation</a>
+  <a href="#guide">Guide</a>
+  <a href="#github">GitHub</a>
+</nav>
 
-    <section id="about">
-        <h2>0. О дистрибутиве Alien Linux</h2>
-        <p style="margin-bottom: 14px;">
-            <strong>Alien Linux</strong> — это независимый, сверхлёгкий консольный дистрибутив Linux для архитектуры <code>x86_64</code>, созданный с нуля вокруг философии абсолютного минимализма, прозрачности и контроля над системой. В эпоху, когда современные операционные системы весят десятки гигабайт и перегружены фоновыми службами, Alien Linux возвращает классический подход: вся система умещается на крошечной флешке и целиком работает в оперативной памяти.
-        </p>
-        <p style="margin-bottom: 14px;">
-            Дистрибутив не использует тяжеловесный <code>systemd</code> или сложные графические оболочки по умолчанию. Вместо этого он опирается на монолитное ядро Linux, проверенный набор утилит <code>BusyBox</code> и сверхбыстрый супервизор процессов <code>runit</code>. Благодаря этому система загружается за считанные секунды даже на старых ноутбуках и мгновенно откликается на каждую команду.
-        </p>
+<header>
+  <h1>👽 Alien Linux 1.0 (Frosty Tux)</h1>
+  <p>Сверхлёгкий консольный дистрибутив <code>x86_64</code> на базе <b>BusyBox</b>, <b>runit</b> и пакетного менеджера <b>apkg</b>. Работает 100% в оперативной памяти.</p>
+</header>
 
-        <h3 style="color: #00ff41; font-size: 1.1rem; margin: 18px 0 10px;">Ключевые особенности и архитектура</h3>
-        <ul>
-            <li><strong>Режим 100% RAM Live:</strong> при включении компьютера загрузчик <code>isolinux</code> полностью распаковывает образ системы в оперативную память. После появления приглашения ко входу загрузочную флешку можно вытащить — система продолжит полноценно работать без носителя.</li>
-            <li><strong>Собственный пакетный менеджер <code>apkg</code>:</strong> написанный специально для Alien Linux консольный менеджер пакетов, который умеет синхронизировать базы, разрешать зависимости и скачивать нужные программы с библиотеками напрямую в память.</li>
-            <li><strong>Облачный репозиторий <code>[universe]</code>:</strong> собственный онлайн-репозиторий программ, в котором собраны самые полезные утилиты для работы в консоли (файловые менеджеры, редакторы, системные мониторы, браузеры и консольные игры) с предварительно упакованными зависимостями.</li>
-            <li><strong>Сеть и Wi-Fi «из коробки»:</strong> автоматическое поднятие проводного Ethernet, поддержка раздачи интернета со смартфона по USB (Android/iPhone USB Tethering) и встроенная утилита <code>wifi</code> для быстрого поиска и подключения к беспроводным точкам доступа.</li>
-            <li><strong>Релиз 1.0 «Frosty Tux» (2027):</strong> первый стабильный выпуск проекта, созданный к новому 2027 году и прошедший полный цикл тестирования как в виртуальной среде QEMU, так и на реальном железе.</li>
-        </ul>
+<section id="about">
+  <h2>About Alien Linux</h2>
+  <p>Независимый минималистичный дистрибутив без systemd. Загружается за секунды в RAM (после появления входа флешку можно вытащить), поднимает сеть и Wi-Fi «из коробки» и ставит софт из облачного репозитория <code>[universe]</code>.</p>
+</section>
 
-        <div class="tip">
-            <strong>Для кого создан Alien Linux?</strong> Для энтузиастов Linux, владельцев старых ноутбуков и нетбуков, любителей минимализма и всех, кому нужна карманная «спасательная» или рабочая система на флешке, которая запускается везде и не оставляет следов на жёстком диске.
-        </div>
-    </section>
+<section id="install">
+  <h2>Installation</h2>
+  <p><b>1. Запуск с флешки (Live):</b> запишите ISO и загрузитесь в режиме Legacy BIOS. Логин: <code>root</code> (без пароля).</p>
+  <pre>sudo dd if=alien-linux-1.0-frosty-tux-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync</pre>
+  <p><b>2. Установка на диск (<code>/dev/sda</code>):</b></p>
+  <pre>printf "n\np\n1\n\n\na\n1\nw\n" | fdisk /dev/sda
+[ -b /dev/sda1 ] || mknod /dev/sda1 b 8 1
+mkfs.ext4 -F -L "ALIEN_ROOT" /dev/sda1
+mkdir -p /mnt/hdd /mnt/cd
+mount -t ext4 /dev/sda1 /mnt/hdd && modprobe isofs && mount -t iso9660 -o ro /dev/sr0 /mnt/cd
+cp /mnt/cd/vmlinuz /mnt/cd/initramfs.img /mnt/hdd/
+extlinux --install /mnt/hdd
+dd bs=440 count=1 conv=notrunc if=/usr/lib/syslinux/bios/mbr.bin of=/dev/sda
+printf "DEFAULT alien\nLABEL alien\n  LINUX /vmlinuz\n  INITRD /initramfs.img\n  APPEND quiet console=tty0\n" > /mnt/hdd/syslinux.cfg
+sync && umount /mnt/hdd /mnt/cd && reboot -f</pre>
+</section>
 
-    <section id="requirements">
-        <h2>1. Что нужно для запуска</h2>
-        <ul>
-            <li><strong>Процессор:</strong> любой 64-битный (<code>x86_64</code> / AMD64).</li>
-            <li><strong>Оперативная память:</strong> от 512 МБ (для комфортной установки программ рекомендуется 1–2 ГБ).</li>
-            <li><strong>Режим загрузки:</strong> Legacy BIOS / CSM (отлично работает на ноутбуках 2007–2019 гг., включая Lenovo G570, ThinkPad, HP, Acer, ASUS).</li>
-            <li><strong>Флешка:</strong> от 256 МБ.</li>
-        </ul>
-        <div class="tip">
-            <strong>Фишка Live-режима:</strong> после появления экрана входа флешку можно смело вытащить — вся система уже загружена в оперативную память и продолжает работать без носителя.
-        </div>
-    </section>
+<section id="guide">
+  <h2>Guide</h2>
+  <pre>wifi                         # Поиск Wi-Fi сетей
+wifi "Имя_Сети" "Пароль"     # Подключение к Wi-Fi
+apkg update                  # Обновить базу [universe]
+apkg search                  # Список всех программ
+apkg install fastfetch btop  # Установить софт
+poweroff                     # Выключить ПК</pre>
+</section>
 
-    <section id="quickstart">
-        <h2>2. Запись на флешку и вход</h2>
-        <p>Запишите ISO-образ на USB-флешку (в Linux через <code>dd</code>, в Windows через Rufus в режиме <strong>DD-образ</strong>):</p>
-        <div class="code-box">
-            <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
-            sudo dd if=alien-linux-1.0-frosty-tux-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync
-        </div>
-        <ul>
-            <li>Включите ПК/ноутбук и откройте <strong>Boot Menu</strong> (обычно <code>F12</code>, <code>Fn+F12</code>, <code>F11</code> или кнопка <strong>Novo</strong> на Lenovo).</li>
-            <li>Выберите вашу флешку (<strong>USB HDD</strong>) и нажмите <code>Enter</code> в меню Syslinux.</li>
-            <li>На экране входа введите логин: <code>root</code> (пароль не требуется).</li>
-        </ul>
-    </section>
+<section id="github">
+  <h2>GitHub</h2>
+  <p>Исходники репозитория пакетов <b>[universe]</b> и релизы ISO-образов:</p>
+  <a class="btn" href="https://github.com" target="_blank">davidchekushka-hue/universe ↗</a>
+</section>
 
-    <section id="network">
-        <h2>3. Подключение к интернету</h2>
-        <ul>
-            <li><strong>Кабель (Ethernet) или USB-модем с телефона:</strong> просто воткните провод — сеть и DNS настроятся автоматически за 3 секунды.</li>
-            <li><strong>Wi-Fi:</strong> используйте встроенную команду <code>wifi</code>.</li>
-        </ul>
-        <div class="code-box">
-            <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
-# Посмотреть список доступных Wi-Fi сетей:<br>
-wifi<br><br>
-# Подключиться к сети:<br>
-wifi "Имя_Сети" "Пароль"
-        </div>
-    </section>
-
-    <section id="apkg">
-        <h2>4. Пакетный менеджер apkg</h2>
-        <p>Устанавливает программы в оперативную память напрямую из облачного репозитория <code>[universe]</code> вместе с нужными библиотеками.</p>
-        <div class="code-box">
-            <button class="copy-btn" onclick="copyCode(this)">Копировать</button>
-apkg update              # Обновить список программ<br>
-apkg search              # Показать все доступные программы<br>
-apkg install fastfetch   # Установить программу<br>
-apkg remove fastfetch    # Удалить программу
-        </div>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>Команда</th>
-                    <th>Описание</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td><code>mc</code></td><td>Удобный двухпанельный файловый менеджер (как Total Commander)</td></tr>
-                <tr><td><code>nano файл</code></td><td>Простой текстовый редактор (<code>Ctrl+O</code> сохранить, <code>Ctrl+X</code> выйти)</td></tr>
-                <tr><td><code>vim файл</code></td><td>Продвинутый редактор для программистов</td></tr>
-                <tr><td><code>btop</code> / <code>htop</code></td><td>Мониторы загрузки процессора и оперативной памяти</td></tr>
-                <tr><td><code>links сайт.ru</code></td><td>Консольный браузер для просмотра сайтов в терминале</td></tr>
-                <tr><td><code>fastfetch</code></td><td>Красивая сводка о системе и железе</td></tr>
-                <tr><td><code>hello-alien</code></td><td>Фирменное приветствие Alien Linux</td></tr>
-                <tr><td><code>cmatrix</code> / <code>sl</code></td><td>Матрица в терминале и паровозик</td></tr>
-            </tbody>
-        </table>
-    </section>
-
-    <section id="power">
-        <h2>5. Управление питанием и службами</h2>
-poweroff                 # Выключить компьютер
-
-reboot                   # Перезагрузить компьютер
-
-sv status /var/service/* # Статус фоновых служб runit
-
-
-Важно: все изменения и скачанные файлы хранятся в ОЗУ и очищаются при выключении. Перед выключением скопируйте нужные файлы на другую флешку или жёсткий диск через mc.
-Alien Linux 1.0 (Frosty Tux) • Built with BusyBox, runit & apkg • Happy New Year 2027!
-
-function copyCode(btn) {
-const box = btn.parentElement;
-const text = box.innerText.replace('Копировать', '').trim();
-navigator.clipboard.writeText(text).then(() => {
-btn.innerText = 'Скопировано!';
-setTimeout(() => btn.innerText = 'Копировать', 1500);
-});
-}
-
-
-
+</body>
+</html>
