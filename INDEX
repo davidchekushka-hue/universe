@@ -40,3 +40,11 @@ libs-cmatrix|1.0|Shared libraries for cmatrix|libs-cmatrix-1.0.tar.gz|
 cmatrix|1.0|Package for Alien Linux|cmatrix-1.0.tar.gz|libs-cmatrix
 cowsay|1.0|Package for Alien Linux|cowsay-1.0.tar.gz|
 figlet|1.0|Package for Alien Linux|figlet-1.0.tar.gz|
+alien-desktop|1.0|Xorg + IceWM graphical desktop environment|alien-desktop-1.0.tar.gz|
+pcmanfm|1.0|Package for Alien Linux|pcmanfm-1.0.tar.gz|libs-gtk
+libs-netsurf|1.0|Shared libraries for netsurf|libs-netsurf-1.0.tar.gz|
+netsurf|1.0|Package for Alien Linux|netsurf-1.0.tar.gz|libs-netsurf
+mousepad|1.0|Package for Alien Linux|mousepad-1.0.tar.gz|libs-gtk
+gpicview|1.0|Package for Alien Linux|gpicview-1.0.tar.gz|libs-gtk
+galculator|1.0|Package for Alien Linux|galculator-1.0.tar.gz|libs-gtk
+libs-gtk|1.0|Shared GTK2/GTK3 and GLib libraries|libs-gtk-1.0.tar.gz|
