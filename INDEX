@@ -1,18 +1,20 @@
 hello-alien|1.0|Тестовый пакет из космоса|hello-alien-1.0.tar.gz
 terminfo|6.5|Terminal capability database|terminfo-6.5.tar.gz
 curl|8.11|Command line tool for transferring data with URLs|curl-8.11.tar.gz
-htop|1.0|Standalone package for Alien Linux|htop-1.0.tar.gz
-btop|1.0|Standalone package for Alien Linux|btop-1.0.tar.gz
-fastfetch|1.0|Standalone package for Alien Linux|fastfetch-1.0.tar.gz
 ncdu|1.0|Standalone package for Alien Linux|ncdu-1.0.tar.gz
-mc|1.0|Standalone package for Alien Linux|mc-1.0.tar.gz
-nano|1.0|Standalone package for Alien Linux|nano-1.0.tar.gz
-vim|1.0|Standalone package for Alien Linux|vim-1.0.tar.gz
-tmux|1.0|Standalone package for Alien Linux|tmux-1.0.tar.gz
-links|1.0|Standalone package for Alien Linux|links-1.0.tar.gz
-nmap|1.0|Standalone package for Alien Linux|nmap-1.0.tar.gz
-git|1.0|Standalone package for Alien Linux|git-1.0.tar.gz
-sl|1.0|Standalone package for Alien Linux|sl-1.0.tar.gz
-cmatrix|1.0|Standalone package for Alien Linux|cmatrix-1.0.tar.gz
-cowsay|1.0|Standalone package for Alien Linux|cowsay-1.0.tar.gz
-figlet|1.0|Standalone package for Alien Linux|figlet-1.0.tar.gz
+yyjson|0.13.0|A high performance JSON library written in ANSI C|yyjson-0.13.0.tar.gz|
+fastfetch|2.74.0|A feature-rich and performance oriented neofetch like system information tool|fastfetch-2.74.0.tar.gz|
+htop|3.5.3|Interactive process viewer|htop-3.5.3.tar.gz|
+btop|1.4.8|A monitor of system resources, bpytop ported to C++|btop-1.4.8.tar.gz|
+mc|4.8.33|A file manager that emulates Norton Commander|mc-4.8.33.tar.gz|
+nano|9.4|Pico editor clone with enhancements|nano-9.4.tar.gz|
+vim|9.2.1629|Vi Improved, a highly configurable, improved version of the vi text editor|vim-9.2.1629.tar.gz|
+tmux|3.8_b|Terminal multiplexer|tmux-3.8_b.tar.gz|
+links|2.30|A text WWW browser, similar to Lynx|links-2.30.tar.gz|
+lua54|5.4.9|Powerful lightweight programming language designed for extending applications|lua54-5.4.9.tar.gz|
+nmap|7.993|Utility for network discovery and security auditing|nmap-7.993.tar.gz|
+git|2.98.0|the fast distributed version control system|git-2.98.0.tar.gz|
+sl|5.05|Steam Locomotive runs across your terminal when you type "sl" as you meant to type "ls"|sl-5.05.tar.gz|
+cmatrix|2.0|A curses-based scrolling 'Matrix'-like screen|cmatrix-2.0.tar.gz|
+cowsay|3.8.4|Configurable talking cow (and a bit more)|cowsay-3.8.4.tar.gz|
+figlet|2.2.5|A program for making large letters out of ordinary text|figlet-2.2.5.tar.gz|
